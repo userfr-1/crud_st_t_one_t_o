@@ -1,0 +1,112 @@
+[
+  {
+    "model": "configapp.user",
+    "pk": 1,
+    "fields": {
+      "phone_number": "+998901112233",
+      "email": "stud1@mail.com",
+      "password": "pbkdf2_sha256$600000$stud1pass$kNXX...hash",
+      "is_student": true,
+      "is_teacher": false,
+      "is_admin": false,
+      "is_active": true
+    }
+  },
+  {
+    "model": "configapp.user",
+    "pk": 2,
+    "fields": {
+      "phone_number": "+998901112244",
+      "email": "stud2@mail.com",
+      "password": "pbkdf2_sha256$600000$stud2pass$kNXX...hash",
+      "is_student": true,
+      "is_teacher": false,
+      "is_admin": false,
+      "is_active": true
+    }
+  },
+  {
+    "model": "configapp.user",
+    "pk": 3,
+    "fields": {
+      "phone_number": "+998901112255",
+      "email": "teach1@mail.com",
+      "password": "pbkdf2_sha256$600000$teach1pass$kNXX...hash",
+      "is_student": false,
+      "is_teacher": true,
+      "is_admin": false,
+      "is_active": true
+    }
+  },
+  {
+    "model": "configapp.user",
+    "pk": 4,
+    "fields": {
+      "phone_number": "+998901112266",
+      "email": "teach2@mail.com",
+      "password": "pbkdf2_sha256$600000$teach2pass$kNXX...hash",
+      "is_student": false,
+      "is_teacher": true,
+      "is_admin": false,
+      "is_active": true
+    }
+  },
+  {
+    "model": "configapp.user",
+    "pk": 5,
+    "fields": {
+      "phone_number": "+998901112277",
+      "email": "stud3@mail.com",
+      "password": "pbkdf2_sha256$600000$stud3pass$kNXX...hash",
+      "is_student": true,
+      "is_teacher": false,
+      "is_admin": false,
+      "is_active": true
+    }
+  },
+  {
+    "model": "configapp.student",
+    "pk": 1,
+    "fields": {
+      "user": 1,
+      "faculty": "Informatika",
+      "group": "INF-101"
+    }
+  },
+  {
+    "model": "configapp.student",
+    "pk": 2,
+    "fields": {
+      "user": 2,
+      "faculty": "Matematika",
+      "group": "MAT-202"
+    }
+  },
+  {
+    "model": "configapp.teacher",
+    "pk": 1,
+    "fields": {
+      "user": 3,
+      "subject": "Django",
+      "experience": 5
+    }
+  },
+  {
+    "model": "configapp.teacher",
+    "pk": 2,
+    "fields": {
+      "user": 4,
+      "subject": "Machine Learning",
+      "experience": 3
+    }
+  },
+  {
+    "model": "configapp.student",
+    "pk": 3,
+    "fields": {
+      "user": 5,
+      "faculty": "Fizika",
+      "group": "PHY-303"
+    }
+  }
+]
